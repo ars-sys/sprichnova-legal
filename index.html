@@ -35,7 +35,7 @@
 
 <h1>プライバシーポリシー / Privacy Policy</h1>
 <p class="meta">SprichNova ／ 提供者: ARS, K.K.</p>
-<p class="meta">最終更新日 / Last updated: 2026-11-22 ／ お問い合わせ: <a href="mailto:developer@ars-dev.co.jp">developer@ars-dev.co.jp</a></p>
+<p class="meta">最終更新日 / Last updated: 2026-12-16 ／ お問い合わせ: <a href="mailto:developer@ars-dev.co.jp">developer@ars-dev.co.jp</a></p>
 
 <hr>
 
@@ -47,6 +47,8 @@
 <h3>2. 取得・処理する情報</h3>
 <ul>
   <li><strong>学習コンテンツ（テキスト）</strong>: 会話練習や読解の解答など、ユーザーが入力・生成したテキストを、AIによるフィードバック生成のため当社のバックエンドを経由して Anthropic 社の Claude API に送信します。</li>
+  <li><strong>返事の読み上げ（iOS 版 1.14 から・プレミアム会員）</strong>: AI の先生の返事（あなたが話した内容ではありません）を、当社のバックエンドを経由して Microsoft の Azure AI Speech に送り、音声にして再生します。当社のバックエンドは文を保存しません。</li>
+  <li><strong>購読の記録（iOS 版 1.14 から・プレミアム会員）</strong>: プレミアム会員の AI の月の上限を数えるため、AI を使うたびに Apple が署名した購読の記録を当社のバックエンドに送ります。当社のバックエンドは、購読の取引番号と今月の AI の利用回数だけを保存します。氏名や支払いの情報は含まれません。</li>
   <li><strong>音声（マイク）</strong>: 発音の採点・AI 会話のためにマイクで録音した音声を使用します。発音の採点（iOS 版 1.7・Android 版 1.2 から）は端末の中の音声認識モデルで行い、音声も結果も端末の外に送りません（モデルは初回に当社のサーバーからダウンロードします）。AI 会話の文字起こしには Apple の音声認識機能を利用し、この過程で音声が Apple のサーバーに送信される場合があります。録音音声を当社が収集・保存することはありません。</li>
   <li><strong>アプリ内設定・学習進捗</strong>: 学習プラン、目標、単語帳、録音、ダウンロード状態などは端末内（ローカルストレージ）にのみ保存されます。</li>
 </ul>
@@ -60,9 +62,10 @@
   <li><strong>Anthropic, PBC（Claude API）</strong>: 学習テキストの処理。</li>
   <li><strong>Apple Inc.（音声認識）</strong>: 音声の文字起こし。</li>
   <li><strong>Cloudflare, Inc.（バックエンド基盤）</strong>: 当社プロキシの実行。</li>
+  <li><strong>Microsoft Corporation（Azure AI Speech）</strong>: AI の先生の返事の読み上げ（プレミアム会員）。</li>
 </ul>
 <p>これらの提供は機能提供に必要な範囲に限られ、ユーザーを特定する目的での販売や共有は行いません。これらの第三者は、当社と同等以上の水準でデータを保護することが求められ、各社のプライバシーポリシーに従ってデータを取り扱います。Anthropic 社は、API 経由で送信されたデータをモデルの学習には使用しません。</p>
-<p>なお、AI機能を初めて利用する際に、どのデータがどの第三者（Anthropic 社）に送信されるかをアプリ内で明示し、ユーザーの同意を得たうえで送信を行います。同意しない場合、AI機能は利用されず、データは送信されません。</p>
+<p>なお、AI機能を初めて利用する際に、どのデータがどの第三者（Anthropic 社、読み上げは Microsoft 社）に送信されるかをアプリ内で明示し、ユーザーの同意を得たうえで送信を行います。同意しない場合、AI機能は利用されず、データは送信されません。</p>
 
 <h3>4-2. ラジオ音声について</h3>
 <p>聴解機能の「ラジオ」タブは、ドイツの国際放送 Deutsche Welle（DW）が公開しているドイツ語学習者向けポッドキャストの RSS フィードを読み込み、音声は DW の配信サーバーから直接再生します。本アプリが音声を再配布することはありません。オフライン再生のために端末内へ保存した音声ファイルは、アプリの削除で消去されます。この通信にユーザーを識別する情報は含まれません。</p>
@@ -112,6 +115,8 @@
 <h3>2. Information We Process</h3>
 <ul>
   <li><strong>Learning content (text):</strong> Text you enter or generate (e.g., conversation practice and reading answers) is sent through our backend to Anthropic's Claude API to produce AI feedback.</li>
+  <li><strong>Reading replies aloud (iOS version 1.14 and later, Premium members):</strong> The AI tutor's replies (not what you say) are sent through our backend to Microsoft Azure AI Speech to be turned into audio. Our backend does not store the text.</li>
+  <li><strong>Subscription record (iOS version 1.14 and later, Premium members):</strong> To apply the monthly limit on AI uses, the app sends the subscription record signed by Apple to our backend with each AI request. Our backend keeps only the subscription's transaction number and the number of AI uses this month; it contains no name or payment details.</li>
   <li><strong>Audio (microphone):</strong> Microphone audio is used for pronunciation scoring and AI conversation. Pronunciation scoring (iOS version 1.7 and Android version 1.2 and later) runs on an on-device speech recognition model; neither the audio nor the results leave your device (the model is downloaded once from our server). Speech-to-text for AI conversation uses Apple's speech recognition, which may transmit audio to Apple's servers. We do not collect or store your audio recordings.</li>
   <li><strong>In-app settings &amp; progress:</strong> Study plans, goals, your word list, recordings, and download state are stored only on your device (local storage).</li>
 </ul>
@@ -120,8 +125,8 @@
 <p>Information is used solely to provide the learning features (conversation generation, explanations, pronunciation practice, feedback). We do not use it for advertising or tracking.</p>
 
 <h3>4. Third Parties</h3>
-<p>To provide features we use: <strong>Anthropic, PBC (Claude API)</strong> for processing learning text; <strong>Apple Inc.</strong> for speech recognition; <strong>Cloudflare, Inc.</strong> to run our backend proxy. We do not sell or share data to identify users. These third parties are required to protect your data to a standard equal to or greater than ours and handle it under their own privacy policies. Anthropic does not use data submitted via its API to train its models.</p>
-<p>The first time you use an AI feature, the app discloses in-app what data is sent and to which third party (Anthropic), and obtains your consent before sending. If you do not consent, AI features are not used and no data is sent.</p>
+<p>To provide features we use: <strong>Anthropic, PBC (Claude API)</strong> for processing learning text; <strong>Apple Inc.</strong> for speech recognition; <strong>Cloudflare, Inc.</strong> to run our backend proxy; <strong>Microsoft Corporation (Azure AI Speech)</strong> to read the AI tutor's replies aloud for Premium members. We do not sell or share data to identify users. These third parties are required to protect your data to a standard equal to or greater than ours and handle it under their own privacy policies. Anthropic does not use data submitted via its API to train its models.</p>
+<p>The first time you use an AI feature, the app discloses in-app what data is sent and to which third parties (Anthropic, and Microsoft for reading replies aloud), and obtains your consent before sending. If you do not consent, AI features are not used and no data is sent.</p>
 
 <h3>4-2. Radio Audio</h3>
 <p>The Listening tab's radio section reads the RSS feeds of the German-learner podcasts published by Deutsche Welle (DW), Germany's international broadcaster, and plays the audio directly from DW's own servers. The App does not redistribute that audio. Files cached on your device for offline playback are removed when you delete the App. These requests carry no information identifying you.</p>
