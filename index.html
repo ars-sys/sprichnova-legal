@@ -35,7 +35,7 @@
 
 <h1>プライバシーポリシー / Privacy Policy</h1>
 <p class="meta">SprichNova ／ 提供者: ARS, K.K.</p>
-<p class="meta">最終更新日 / Last updated: 2026-12-16 ／ お問い合わせ: <a href="mailto:developer@ars-dev.co.jp">developer@ars-dev.co.jp</a></p>
+<p class="meta">最終更新日 / Last updated: 2026-12-27 ／ お問い合わせ: <a href="mailto:developer@ars-dev.co.jp">developer@ars-dev.co.jp</a></p>
 
 <hr>
 
@@ -49,12 +49,14 @@
   <li><strong>学習コンテンツ（テキスト）</strong>: 会話練習や読解の解答など、ユーザーが入力・生成したテキストを、AIによるフィードバック生成のため当社のバックエンドを経由して Anthropic 社の Claude API に送信します。</li>
   <li><strong>返事の読み上げ（iOS 版 1.14 から・プレミアム会員）</strong>: AI の先生の返事（あなたが話した内容ではありません）を、当社のバックエンドを経由して Microsoft の Azure AI Speech に送り、音声にして再生します。当社のバックエンドは文を保存しません。</li>
   <li><strong>購読の記録（iOS 版 1.14 から・プレミアム会員）</strong>: プレミアム会員の AI の月の上限を数えるため、AI を使うたびに Apple が署名した購読の記録を当社のバックエンドに送ります。当社のバックエンドは、購読の取引番号と今月の AI の利用回数だけを保存します。氏名や支払いの情報は含まれません。</li>
-  <li><strong>音声（マイク）</strong>: 発音の採点・AI 会話のためにマイクで録音した音声を使用します。発音の採点（iOS 版 1.7・Android 版 1.2 から）は端末の中の音声認識モデルで行い、音声も結果も端末の外に送りません（モデルは初回に当社のサーバーからダウンロードします）。AI 会話の文字起こしには Apple の音声認識機能を利用し、この過程で音声が Apple のサーバーに送信される場合があります。録音音声を当社が収集・保存することはありません。</li>
-  <li><strong>アプリ内設定・学習進捗</strong>: 学習プラン、目標、単語帳、録音、ダウンロード状態などは端末内（ローカルストレージ）にのみ保存されます。</li>
+  <li><strong>学習の記録の要約（iOS 版 1.18 から・プレミアム会員）</strong>: 1 日 1 回の学習の分析（助言）を作るため、学習の記録の要約（単語・読解の正誤、書き取り・発音・模擬試験の点数、レベル診断の結果、読んだ文法の項目、聞いた時間、辞書で調べた語、学習した日、会話の文）と、選んだ級と試験日を、当社のバックエンドを経由して Anthropic 社の Claude API に送ります。記録そのものは端末の中に保存し、当社のバックエンドは要約の文を保存しません。</li>
+  <li><strong>学習アシスタント（iOS 版 1.18 から・プレミアム会員）</strong>: 学習アシスタントに質問すると、質問の文、直近のやりとり（10 往復まで）、選んだ試験の級と日、最新の助言、上の学習の記録の要約を、当社のバックエンドを経由して Anthropic 社の Claude API に送り、答えを作ります。やりとりは端末の中に保存し、当社のバックエンドは質問と答えの文を保存しません。声で質問するときの文字起こしは、下の「音声（マイク）」のとおり Apple の音声認識機能を使います。ホームでの先生のあいさつや声かけは、端末の中の記録だけで選び、外には送りません。</li>
+  <li><strong>音声（マイク）</strong>: 発音の採点・AI 会話・学習アシスタントへの質問のためにマイクで録音した音声を使用します。発音の採点（iOS 版 1.7・Android 版 1.2 から）は端末の中の音声認識モデルで行い、音声も結果も端末の外に送りません（モデルは初回に当社のサーバーからダウンロードします）。AI 会話と質問の文字起こしには Apple の音声認識機能を利用し、この過程で音声が Apple のサーバーに送信される場合があります。録音音声を当社が収集・保存することはありません。</li>
+  <li><strong>アプリ内設定・学習進捗</strong>: 学習プラン、目標、単語帳、録音、学習の記録、ダウンロード状態などは端末内（ローカルストレージ）に保存されます。プレミアム会員の学習の分析と質問のときだけ、上に書いた要約を送ります。</li>
 </ul>
 
 <h3>3. 情報を利用する目的</h3>
-<p>取得した情報は、ドイツ語学習機能（会話生成、解説、発音練習、フィードバック）の提供のためにのみ利用します。広告配信や行動追跡（トラッキング）には一切利用しません。</p>
+<p>取得した情報は、ドイツ語学習機能（会話生成、解説、発音練習、フィードバック、学習の分析と質問への答え）の提供のためにのみ利用します。広告配信や行動追跡（トラッキング）には一切利用しません。</p>
 
 <h3>4. 第三者への提供・委託</h3>
 <p>機能提供のため、以下のサービスを利用します。</p>
@@ -71,7 +73,7 @@
 <p>聴解機能の「ラジオ」タブは、ドイツの国際放送 Deutsche Welle（DW）が公開しているドイツ語学習者向けポッドキャストの RSS フィードを読み込み、音声は DW の配信サーバーから直接再生します。本アプリが音声を再配布することはありません。オフライン再生のために端末内へ保存した音声ファイルは、アプリの削除で消去されます。この通信にユーザーを識別する情報は含まれません。</p>
 
 <h3>4-3. 辞書について</h3>
-<p>辞書機能は、アプリに同梱した辞書データを端末内で検索するもので、通信もAIの利用も行いません。検索した語や単語帳の内容が当社や第三者に送信されることはありません。</p>
+<p>辞書機能は、アプリに同梱した辞書データを端末内で検索するもので、通信もAIの利用も行いません。検索した語や単語帳の内容が、検索のために当社や第三者に送信されることはありません。ただし、プレミアム会員の学習の分析と学習アシスタントを使うときは、最近調べた語が、上の「学習の記録の要約」の一部として送られます。</p>
 
 <h3>5. データの保存期間</h3>
 <p>学習設定・進捗・単語帳・録音は端末内にのみ保存され、アプリの削除で消去されます。AIへ送信したテキストの取り扱いは各提供事業者のポリシーに従います。</p>
@@ -117,12 +119,14 @@
   <li><strong>Learning content (text):</strong> Text you enter or generate (e.g., conversation practice and reading answers) is sent through our backend to Anthropic's Claude API to produce AI feedback.</li>
   <li><strong>Reading replies aloud (iOS version 1.14 and later, Premium members):</strong> The AI tutor's replies (not what you say) are sent through our backend to Microsoft Azure AI Speech to be turned into audio. Our backend does not store the text.</li>
   <li><strong>Subscription record (iOS version 1.14 and later, Premium members):</strong> To apply the monthly limit on AI uses, the app sends the subscription record signed by Apple to our backend with each AI request. Our backend keeps only the subscription's transaction number and the number of AI uses this month; it contains no name or payment details.</li>
-  <li><strong>Audio (microphone):</strong> Microphone audio is used for pronunciation scoring and AI conversation. Pronunciation scoring (iOS version 1.7 and Android version 1.2 and later) runs on an on-device speech recognition model; neither the audio nor the results leave your device (the model is downloaded once from our server). Speech-to-text for AI conversation uses Apple's speech recognition, which may transmit audio to Apple's servers. We do not collect or store your audio recordings.</li>
-  <li><strong>In-app settings &amp; progress:</strong> Study plans, goals, your word list, recordings, and download state are stored only on your device (local storage).</li>
+  <li><strong>Summary of your study record (iOS version 1.18 and later, Premium members):</strong> To write the once-a-day study review (advice), a summary of your study record (vocabulary and reading results; dictation, pronunciation and mock exam scores; level-check results; the grammar points you read; listening time; words you looked up in the dictionary; the days you studied; and sentences from your conversations), together with the level and exam date you chose, is sent through our backend to Anthropic's Claude API. The record itself is stored on your device; our backend does not store the summary.</li>
+  <li><strong>Study assistant (iOS version 1.18 and later, Premium members):</strong> When you ask the study assistant a question, the question, your recent exchanges with it (up to 10), the exam level and date you chose, the latest advice and the summary of your study record described above are sent through our backend to Anthropic's Claude API to write the answer. Your exchanges are stored on your device; our backend does not store the questions or answers. Spoken questions are transcribed with Apple's speech recognition, as described under &ldquo;Audio (microphone)&rdquo; below. The teacher's greetings and suggestions on the home screen are chosen on your device only and nothing is sent.</li>
+  <li><strong>Audio (microphone):</strong> Microphone audio is used for pronunciation scoring, AI conversation and questions to the study assistant. Pronunciation scoring (iOS version 1.7 and Android version 1.2 and later) runs on an on-device speech recognition model; neither the audio nor the results leave your device (the model is downloaded once from our server). Speech-to-text for AI conversation and questions uses Apple's speech recognition, which may transmit audio to Apple's servers. We do not collect or store your audio recordings.</li>
+  <li><strong>In-app settings &amp; progress:</strong> Study plans, goals, your word list, recordings, your study record, and download state are stored on your device (local storage). Only the summary described above is sent, and only for the study review and study assistant for Premium members.</li>
 </ul>
 
 <h3>3. How We Use Information</h3>
-<p>Information is used solely to provide the learning features (conversation generation, explanations, pronunciation practice, feedback). We do not use it for advertising or tracking.</p>
+<p>Information is used solely to provide the learning features (conversation generation, explanations, pronunciation practice, feedback, study reviews and answers to your questions). We do not use it for advertising or tracking.</p>
 
 <h3>4. Third Parties</h3>
 <p>To provide features we use: <strong>Anthropic, PBC (Claude API)</strong> for processing learning text; <strong>Apple Inc.</strong> for speech recognition; <strong>Cloudflare, Inc.</strong> to run our backend proxy; <strong>Microsoft Corporation (Azure AI Speech)</strong> to read the AI tutor's replies aloud for Premium members. We do not sell or share data to identify users. These third parties are required to protect your data to a standard equal to or greater than ours and handle it under their own privacy policies. Anthropic does not use data submitted via its API to train its models.</p>
@@ -132,7 +136,7 @@
 <p>The Listening tab's radio section reads the RSS feeds of the German-learner podcasts published by Deutsche Welle (DW), Germany's international broadcaster, and plays the audio directly from DW's own servers. The App does not redistribute that audio. Files cached on your device for offline playback are removed when you delete the App. These requests carry no information identifying you.</p>
 
 <h3>4-3. Dictionary</h3>
-<p>The dictionary searches data bundled with the App entirely on your device. It makes no network requests and uses no AI. The words you look up and the contents of your word list are never sent to us or to any third party.</p>
+<p>The dictionary searches data bundled with the App entirely on your device. It makes no network requests and uses no AI. The words you look up and the contents of your word list are never sent to us or to any third party for the search itself. When Premium members use the study review or the study assistant, recently looked-up words are sent as part of the study record summary described above.</p>
 
 <h3>5. Data Retention</h3>
 <p>Settings, progress, your word list, and recordings live only on your device and are removed when you delete the App. Text sent to AI is handled per each provider's policy.</p>
